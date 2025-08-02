@@ -1,0 +1,373 @@
+/* * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+}
+
+header {
+    text-align: center;
+    background-color: #333;
+    color: white;
+    padding: 20px;
+}
+
+header h1 {
+    font-size: 3em;
+}
+
+.apartment-types, .house-types {
+    margin-top: 20px;
+}
+
+.apartment-types ul, .house-types ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.apartment-types li, .house-types li {
+    font-size: 1.2em;
+    margin: 10px 0;
+}
+
+.image-section {
+    display: flex;
+    justify-content: space-between;
+    padding: 40px;
+    background-color: #fff;
+}
+
+.large-image img {
+    width: 60%;
+    border-radius: 8px;
+}
+
+.small-images {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.small-image img {
+    width: 100%;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+.small-image img:hover {
+    transform: scale(1.05);
+}
+
+.image-gallery {
+    display: flex;
+    justify-content: space-around;
+    padding: 40px;
+    background-color: #f9f9f9;
+}
+
+.image-card {
+    position: relative;
+    text-align: center;
+}
+
+.image-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.image-card button {
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    padding: 10px;
+    margin-top: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.image-card button:hover {
+    background-color: #0056b3;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #fff;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    top: 50px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 200px;
+}
+
+.dropdown-content ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.dropdown-content li {
+    margin: 5px 0;
+}
+
+.booking-form, .comments, .about, .contact { */
+.room-types {
+    display: none;
+    position: absolute;
+    background-color: #fff;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgb(37, 37, 95);
+    top: 50px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 200px;
+}
+
+.room-types ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.room-types li {
+    margin: 5px 0;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color:white;
+    color: #333;
+    background-image: url(./g.webp);
+    background-size: 100% 45vh;
+    background-position: top center;
+    background-repeat: no-repeat;
+}
+h5 {
+  background-color: #2e2e96;
+    color: white;
+    padding: 10px;
+    text-align: center;
+
+}
+figure {
+    text-align: center;
+}
+
+/* Header */
+header {
+    background-color: #2e2e96;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 1em;
+     background-color: #2e2e96;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    margin-top: 0px;
+   
+}
+
+/* Room Types & Property Types */
+section {
+    padding: 20px;
+    margin: 20px;
+}
+
+h2 {
+    font-size: 1.8em;
+    margin-bottom: 10px;
+}
+
+ul {
+    list-style-type: none;
+}
+
+li {
+    font-size: 1.2em;
+    padding: 5px;
+}
+
+/* Gallery Section */
+.gallery {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px;
+}
+
+.image-container {
+    display: flex;
+    border: 4px solid;
+    
+}
+.img {
+   margin: 50px;
+   gap: 30px;
+   flex-direction: row;
+   display: flex;
+    
+}
+
+.main-image {
+    flex: 2;
+    padding: 10px;
+   
+}
+.small-images {
+   gap: 20px;
+   margin-top: 50px;
+   
+}
+.small-image {
+   gap: 20px;
+   margin-top: 10px;
+
+   
+}
+/* .container{
+margin: 100px;
+background-color:;
+} */
+.big-image {
+    width: 1000px;
+    border-radius: 15px;
+    height: 600px;
+}
+
+.thumbnail-images {
+    display: flex;
+    flex-direction: column;
+    /* justify-content: space-between; */
+    padding-left: 00px;
+}
+
+.thumbnail {
+    position: relative;
+    cursor: pointer;
+    transition: transform 0.3s ease-in-out;
+
+}
+
+.thumbnail:hover {
+    transform: scale(1.1);
+}
+
+.thumbnail img {
+    width: 310px;
+    height: 190px;
+    border-radius: 5px ;
+}
+
+figcaption {
+    font-size: 0.9em;
+    /* text-align: center; */
+    margin-top: 100px;
+     float: inline-end; 
+     padding-right: 680px;
+    
+
+}
+
+.image-dropdown {
+    display: none;
+}
+
+.image-dropdown .dropdown-content {
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.thumbnail.active + .image-dropdown {
+    display: block;
+}
+
+/* Booking Section */
+.booking {
+    background-color: #fff;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border: #2a2a72 solid;
+}
+
+input, textarea, button {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 20px;
+    border: 3px solid #2a2a72;
+}
+
+button {
+    background-color: #2a2a72;
+    color: white;
+    cursor: pointer;
+    width:200px;
+}
+
+
+button:hover {
+    background-color: white;
+    color: black;
+}
+
+/* Comments Section */
+.comments {
+    margin: 20px;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: #2a2a72;
+    border: #2a2a72 solid;
+    
+}
+.cta-btn{
+ background-color:rgb(28, 28, 82);
+ color:white;
+ padding: 15px 30px;
+ font-size: 1.1rem;
+ border: none;
+ border-radius: 5px;
+ text-transform: uppercase;
+ font-weight: bold;
+ cursor: pointer;
+ transition:background-color 0.3s ease;
+ text-decoration: none;
+}
+.cta-btn:hover{
+ background-color:white;
+ color: black;
+
+}
+
+/* About & Contact Section */
+.about, .contact {
+    background-color: #fff;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border:#2a2a72 solid;
+}
+
+address {
+    font-style: normal;
+}
